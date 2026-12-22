@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Result Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🎓 Students Result Management System</h2>
+        <p>Manage Student Information and Academic Results</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Dashboard -->
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+            <div class="card">
+                <h3>Total Students</h3>
+                <h1 id="totalStudents">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Passed Students</h3>
+                <h1 id="passedStudents">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Failed Students</h3>
+                <h1 id="failedStudents">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Average GPA</h3>
+                <h1 id="averageGPA">0.00</h1>
+            </div>
+        </div>
+
+        <!-- Add Student -->
+        <section>
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="studentName"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="roll"
+                    placeholder="Roll Number" required>
+
+                <input type="text" id="department"
+                    placeholder="Department" required>
+
+                <input type="text" id="semester"
+                    placeholder="Semester" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <!-- Student List -->
+        <section>
+            <h2>Student List</h2>
+
+            <input type="text" id="searchStudent"
+                placeholder="Search by name or roll...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Semester</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Add Result -->
+        <section>
+            <h2>Add Student Result</h2>
+
+            <form id="resultForm">
+                <select id="resultStudent" required>
+                    <option value="">Select Student</option>
+                </select>
+
+                <input type="number" id="subject1"
+                    placeholder="Subject 1 Marks" min="0" max="100" required>
+
+                <input type="number" id="subject2"
+                    placeholder="Subject 2 Marks" min="0" max="100" required>
+
+                <input type="number" id="subject3"
+                    placeholder="Subject 3 Marks" min="0" max="100" required>
+
+                <input type="number" id="subject4"
+                    placeholder="Subject 4 Marks" min="0" max="100" required>
+
+                <input type="number" id="subject5"
+                    placeholder="Subject 5 Marks" min="0" max="100" required>
+
+                <button type="submit">Save Result</button>
+            </form>
+        </section>
+
+        <!-- Result List -->
+        <section>
+            <h2>Student Results</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll</th>
+                            <th>Name</th>
+                            <th>Total Marks</th>
+                            <th>GPA</th>
+                            <th>Grade</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="resultTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Students Result Management System | College Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
